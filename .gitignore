@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database and model binaries
+data/chromadb/
+data/models/
+
+# Streamlit configurations and secrets
+.streamlit/
+
+# Environment variables / API Keys
+.env
+
+# VS Code settings
+.vscode/settings.json
