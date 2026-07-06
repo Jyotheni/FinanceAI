@@ -1,4 +1,4 @@
-# 📈 FinSight — AI Financial Advisor
+# FinSight — AI Financial Advisor
 
 A full-stack Gen AI project with 3 layers:
 1. **Data Agent** → fetches real financial data (yfinance, SEC EDGAR, news)
@@ -7,7 +7,7 @@ A full-stack Gen AI project with 3 layers:
 
 ---
 
-## 🚀 Quick Setup
+## Quick Setup
 
 ### 1. Install dependencies
 ```bash
@@ -31,7 +31,7 @@ streamlit run app.py
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 financial_ai/
@@ -48,7 +48,7 @@ financial_ai/
 
 ---
 
-## 💡 Example Questions to Ask
+## Example Questions to Ask
 
 - *"Is Apple overvalued right now?"*
 - *"Compare Tesla and Ford's financial health"*
@@ -59,7 +59,7 @@ financial_ai/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Tool | Cost |
 |-----------|------|------|
@@ -69,11 +69,11 @@ financial_ai/
 | LLM | LLaMA 3.3 70B via Groq | Free |
 | UI | Streamlit | Free |
 
-**Total cost: $0** ✅
+**Total cost: $0** 
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 FinSight is for educational purposes only. It does not constitute professional financial advice.
 Always consult a licensed financial advisor before making investment decisions.
